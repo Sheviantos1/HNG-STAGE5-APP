@@ -1,0 +1,5 @@
+[staging]
+hng-server ansible_host=54.172.247.208 ansible_user=ubuntu ansible_ssh_private_key_file=~/.ssh/newhng.pem
+
+[staging:vars]
+env_name=staging

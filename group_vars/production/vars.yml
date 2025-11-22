@@ -1,0 +1,19 @@
+---
+app_env: production
+env_name: production
+app_name: myapp
+app_user: ubuntu
+app_directory: "/var/www/myapp-production"
+app_port: 3001
+git_repo: "git@github.com:Sheviantos1/test-node-app.git"
+git_branch: main
+node_version: "18.x"
+enable_ssl: false
+nginx_config_name: "myapp-production"
+nginx_access_log: "/var/log/nginx/myapp_production_access.log"
+nginx_error_log: "/var/log/nginx/myapp_production_error.log"
+pm2_app_name: "myapp-production"
+pm2_instances: 4
+pm2_log_path: "/var/www/myapp-production/logs"
+project_name: momento
+log_group_prefix: "/ec2/production/momento"

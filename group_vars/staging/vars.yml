@@ -1,0 +1,19 @@
+---
+app_env: staging
+env_name: staging
+app_name: myapp
+app_user: ubuntu
+app_directory: "/var/www/myapp-staging"
+app_port: 3000
+git_repo: "git@github.com:Sheviantos1/test-node-app.git"
+git_branch: develop
+node_version: "18.x"
+enable_ssl: false
+nginx_config_name: "myapp-staging"
+nginx_access_log: "/var/log/nginx/myapp_staging_access.log"
+nginx_error_log: "/var/log/nginx/myapp_staging_error.log"
+pm2_app_name: "myapp-staging"
+pm2_instances: 2
+pm2_log_path: "/var/www/myapp-staging/logs"
+project_name: momento
+log_group_prefix: "/ec2/staging/momento"

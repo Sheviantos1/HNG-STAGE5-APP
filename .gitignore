@@ -1,0 +1,7 @@
+secrets/
+.vault_pass
+*.retry
+*.log
+.DS_Store
+__pycache__/
+*.pyc
